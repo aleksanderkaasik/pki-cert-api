@@ -27,8 +27,8 @@ app.post("/sign-ssl", (req, res) => {
     
     const CaKeyPath = path.join(path.resolve(), "./ca/ca.key");
     const CaCertPath = path.join(path.resolve(), "./ca/ca.crt");
-    const RequestCert = path.join(path.resolve(), "./reqs/" + CommonName + "csr");
-    const IssuedCert = path.join(path.resolve(), "./issued/" + CommonName + "crt");
+    const RequestCert = path.join(path.resolve(), "./reqs/" + CommonName + ".csr");
+    const IssuedCert = path.join(path.resolve(), "./issued/" + CommonName + ".crt");
 
     let errorMessages = [];
 
